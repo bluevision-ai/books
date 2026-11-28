@@ -779,7 +779,17 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="session-07-gpt-predicting-what-comes-next-3.3" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-07-gpt-predicting-what-comes-next-3.3">Session 07: GPT: Predicting What Comes Next (§3.3)</h2>
+<p>The second edition of this lecture (28 November 2026, <a href="https://youtu.be/0QYven2_ek4">watch it</a>) fixes every error listed below for the first edition.</p>
+<p>No corrections to the second edition.</p>
+<section id="first-edition-retired-6" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="first-edition-retired-6">First edition (retired)</h3>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Time</th>
@@ -790,37 +800,38 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://youtu.be/5gzaBos-BxM?t=59">0:59</a></td>
+<td>0:59</td>
 <td>Claude, GPT, Gemini, LLaMA, DeepSeek are all decoder-only stacks trained on next-token prediction (again at 25:13)</td>
 <td>Claude’s and GPT-4’s architectures are unpublished, and all of them are also post-trained with SFT and RLHF</td>
 <td>model reports</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/5gzaBos-BxM?t=563">9:23</a></td>
+<td>9:23</td>
 <td>in post-norm stacks the gradients start to vanish</td>
 <td>post-norm has large gradients near the output at initialisation, hence warm-up</td>
 <td>Xiong et al.&nbsp;2020</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/5gzaBos-BxM?t=1513">25:13</a></td>
+<td>25:13</td>
 <td>decoder-only is the only branch where the task lives in the text</td>
 <td>T5, an encoder-decoder, also writes every task as text; what is particular to decoder-only models is that they are trained only to continue the text</td>
 <td>Raffel et al.&nbsp;2020</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/5gzaBos-BxM?t=1092">18:12</a></td>
+<td>18:12</td>
 <td>greedy decoding on a repeating context essentially always loops</td>
 <td>a loop is forced only with a fixed window; with a growing prefix it is an empirical tendency</td>
 <td>Holtzman et al.&nbsp;2020</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/5gzaBos-BxM?t=1449">24:09</a></td>
+<td>24:09</td>
 <td>Canberra and Sydney score the same on everything the objective measures</td>
 <td>the objective scores P(next | prefix), which favours Canberra; the point that there is no truth term stands</td>
 <td>Lin et al.&nbsp;2022, TruthfulQA</td>
 </tr>
 </tbody>
 </table>
+</section>
 </section>
 <section id="session-08-scaling-laws-and-emergence-4.1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-08-scaling-laws-and-emergence-4.1">Session 08: Scaling Laws and Emergence (§4.1)</h2>
