@@ -897,7 +897,17 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="session-09-the-model-zoo-4.2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-09-the-model-zoo-4.2">Session 09: The Model Zoo (§4.2)</h2>
+<p>The second edition of this lecture (3 December 2026, <a href="https://youtu.be/5mDUN_CDfr8">watch it</a>) fixes every error listed below for the first edition.</p>
+<p>No corrections to the second edition.</p>
+<section id="first-edition-retired-8" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="first-edition-retired-8">First edition (retired)</h3>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Time</th>
@@ -908,67 +918,67 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=309">5:09</a></td>
+<td>5:09</td>
 <td>Claude 4 placed in early 2025</td>
 <td>that date is Claude 3.7 Sonnet (24 Feb 2025); Claude 4 came out 22 May 2025</td>
 <td>Anthropic</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=598">9:58</a></td>
+<td>9:58</td>
 <td>InstructGPT used thousands of labellers</td>
 <td>about 40 contractors</td>
 <td>Ouyang et al.&nbsp;2022</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=655">10:55</a></td>
+<td>10:55</td>
 <td>GPT-4V is a vision encoder bolted on afterwards</td>
 <td>OpenAI has not published how GPT-4’s vision was built</td>
 <td>OpenAI 2023</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=801">13:21</a></td>
+<td>13:21</td>
 <td>LLaMA 1 and 2 could just be downloaded</td>
 <td>LLaMA 1 went only to approved researchers under a non-commercial licence; Llama 2 was openly downloadable</td>
 <td>Meta 2023</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=810">13:30</a></td>
+<td>13:30</td>
 <td>LLaMA 1 and 2 use standard multi-head attention; LLaMA 3 adds GQA and RoPE <strong>serious</strong></td>
 <td>RoPE was in LLaMA 1, GQA in Llama 2 34B/70B; Llama 3 uses GQA at every size</td>
 <td>Touvron et al.&nbsp;2023a, 2023b</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=911">15:11</a></td>
+<td>15:11</td>
 <td>RoPE lets a model trained on 8k tokens make sense of token 50k</td>
 <td>RoPE alone does not let a model work past its training length; Llama 3 went from 8k to 128k tokens by continued pre-training on long text with RoPE base 500,000</td>
 <td>Press et al.&nbsp;2022; Grattafiori et al.&nbsp;2024</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=961">16:01</a></td>
+<td>16:01</td>
 <td>DeepSeek entered in 2024</td>
 <td>DeepSeek LLM and DeepSeek Coder came out in November 2023</td>
 <td>DeepSeek-AI 2023</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=996">16:36</a></td>
+<td>16:36</td>
 <td>GRPO needs no reward model and no human-written reasoning examples (also 23:12, 25:09) <strong>serious</strong></td>
 <td>GRPO drops PPO’s learned value model (the critic), not the reward model: DeepSeekMath still scored its samples with a learned reward model. Rule-based rewards and no supervised reasoning data are DeepSeek-R1-Zero only; the released R1 used cold-start chain-of-thought data</td>
 <td>Shao et al.&nbsp;2024; DeepSeek-AI 2025</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=1041">17:21</a></td>
+<td>17:21</td>
 <td>MLA throws nothing away, it only compresses</td>
 <td>the 512-dim latent is a real low-rank limit; it works because the model is trained with it</td>
 <td>DeepSeek-V2 paper, 2024</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=1073">17:53</a></td>
+<td>17:53</td>
 <td>DeepSeek routes each token to the top two experts</td>
 <td>DeepSeek-V2 uses 6 of 160 routed experts plus 2 shared; top-2 of 8 is Mixtral’s scheme</td>
 <td>DeepSeek-V2 paper, 2024</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/a5tsKr4Ohug?t=1233">20:33</a></td>
+<td>20:33</td>
 <td>Gemini Ultra’s 90.0 on MMLU, beside 5-shot scores</td>
 <td>90.0 is CoT@32; Ultra’s 5-shot score is 83.7</td>
 <td>Gemini Team 2023</td>
@@ -976,9 +986,20 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
+</section>
 <section id="session-10-training-and-alignment-5.1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-10-training-and-alignment-5.1">Session 10: Training and Alignment (§5.1)</h2>
+<p>The second edition of this lecture (5 December 2026, <a href="https://youtu.be/AmRKNE1vLRs">watch it</a>) fixes every error listed below for the first edition.</p>
+<p>No corrections to the second edition.</p>
+<section id="first-edition-retired-9" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="first-edition-retired-9">First edition (retired)</h3>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Time</th>
@@ -989,55 +1010,56 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=152">2:32</a></td>
+<td>2:32</td>
 <td>look at what the raw model gives back</td>
 <td>these outputs are constructed examples, not recorded ones</td>
 <td>deck generator</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=209">3:29</a></td>
+<td>3:29</td>
 <td>ChatGPT runs on the same family of weights as GPT-3; 100 million users in two months</td>
 <td>it was fine-tuned from a GPT-3.5-series model; the 100M figure is a UBS estimate</td>
 <td>OpenAI 2022; Reuters 2023</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=467">7:47</a></td>
+<td>7:47</td>
 <td>FLAN used a few thousand demonstrations</td>
 <td>FLAN rewrote 60+ existing NLP datasets through templates; written demonstrations are InstructGPT’s</td>
 <td>Wei et al.&nbsp;2022; Ouyang et al.&nbsp;2022</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=1104">18:24</a></td>
+<td>18:24</td>
 <td>Constitutional AI labels (original, revised) as the preference pair <strong>serious</strong></td>
 <td>revisions are supervised targets; preference labels come from a model comparing two samples against a principle, and human helpfulness labels are kept</td>
 <td>Bai et al.&nbsp;2022</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=1126">18:46</a></td>
+<td>18:46</td>
 <td>Constitutional AI trains every Claude model since</td>
 <td>no primary source states this for every model</td>
 <td>none found</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=1322">22:02</a></td>
+<td>22:02</td>
 <td>the group baseline replaces both the reward model and the value network (also 23:19, 24:46) <strong>serious</strong></td>
 <td>GRPO drops PPO’s learned value model (the critic), not the reward model: DeepSeekMath still scored its samples with a learned reward model. Rule-based rewards and no supervised reasoning data are DeepSeek-R1-Zero only; the released R1 used cold-start chain-of-thought data</td>
 <td>Shao et al.&nbsp;2024; DeepSeek-AI 2025</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=1703">28:23</a></td>
+<td>28:23</td>
 <td>SFT fills helpful only; harmless and honest live only in RL</td>
 <td>SFT data include refusals and safety examples, and RLHF’s honesty gain is partial</td>
 <td>Ouyang et al.&nbsp;2022; Touvron et al.&nbsp;2023b</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/-kOxkWmWyUM?t=1762">29:22</a></td>
+<td>29:22</td>
 <td>what GRPO takes out of DPO</td>
 <td>GRPO takes the value model out of PPO and keeps on-policy sampling, which DPO drops</td>
 <td>Shao et al.&nbsp;2024</td>
 </tr>
 </tbody>
 </table>
+</section>
 </section>
 <section id="session-11-making-models-efficient-5.2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-11-making-models-efficient-5.2">Session 11: Making Models Efficient (§5.2)</h2>
