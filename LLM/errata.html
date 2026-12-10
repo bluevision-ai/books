@@ -1113,7 +1113,17 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="session-12-prompting-rag-and-agents-6.1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-12-prompting-rag-and-agents-6.1">Session 12: Prompting, RAG, and Agents (§6.1)</h2>
+<p>The second edition of this lecture (8 December 2026, <a href="https://youtu.be/KsTzFNlopMA">watch it</a>) fixes every error listed below for the first edition.</p>
+<p>No corrections to the second edition.</p>
+<section id="first-edition-retired-11" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="first-edition-retired-11">First edition (retired)</h3>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Time</th>
@@ -1124,37 +1134,37 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://youtu.be/04mIE7ZuVDI?t=416">6:56</a></td>
+<td>6:56</td>
 <td>the prompt is the left-hand side of the bar</td>
 <td>the predicted token is left of the bar; the prompt sits between the bar and the semicolon</td>
 <td>equation on screen</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/04mIE7ZuVDI?t=648">10:48</a></td>
+<td>10:48</td>
 <td>‘think step by step’, five words in the prompt, gives these gains (also quiz at 11:38) <strong>serious</strong></td>
 <td>these PaLM numbers are few-shot chain of thought with 8 worked examples; zero-shot ‘Let’s think step by step’ is Kojima et al., GSM8K 10.4 to 40.7</td>
 <td>Wei et al.&nbsp;2022; Kojima et al.&nbsp;2022</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/04mIE7ZuVDI?t=925">15:25</a></td>
+<td>15:25</td>
 <td>the embedding space from session 2, unchanged</td>
 <td>RAG retrieves with trained passage encoders (DPR), not word vectors</td>
 <td>Lewis et al.&nbsp;2020</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/04mIE7ZuVDI?t=945">15:45</a></td>
+<td>15:45</td>
 <td>the 3 smallest angles to the question</td>
 <td>the drawing picks nearest by distance; the two agree only for unit vectors</td>
 <td>deck generator</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/04mIE7ZuVDI?t=1120">18:40</a></td>
+<td>18:40</td>
 <td>the whole drop from 88.3 to 53.8 is caused by placement</td>
 <td>moving the document first recovers 22.0 points (75.8); the rest is the 19 distractors</td>
 <td>Liu et al.&nbsp;2024</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/04mIE7ZuVDI?t=1545">25:45</a></td>
+<td>25:45</td>
 <td>fine-tuning can add facts it never saw</td>
 <td>retrieval beats fine-tuning for new knowledge, and new facts learned this way raise hallucination</td>
 <td>Ovadia et al.&nbsp;2024; Gekhman et al.&nbsp;2024</td>
@@ -1162,9 +1172,20 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
+</section>
 <section id="session-13-hallucination-and-trust-7.1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-13-hallucination-and-trust-7.1">Session 13: Hallucination and Trust (§7.1)</h2>
+<p>The second edition of this lecture (9 December 2026, <a href="https://youtu.be/g98HdU8WuOQ">watch it</a>) fixes every error listed below for the first edition.</p>
+<p>No corrections to the second edition.</p>
+<section id="first-edition-retired-12" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="first-edition-retired-12">First edition (retired)</h3>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Time</th>
@@ -1175,31 +1196,32 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://youtu.be/wqo2eO7Yx50?t=219">3:39</a></td>
+<td>3:39</td>
 <td>the distribution is the same shape for Kiknadze as for Paris (recap at 31:12 also prints Kandelaki) <strong>serious</strong></td>
 <td>the distributions differ (long-tail ones are flatter, as the later calibration and self-consistency slides show); what we cannot see is the probability of the sampled token. The name is Kiknadze</td>
 <td>GPT-4 report (OpenAI 2023), Fig. 8</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/wqo2eO7Yx50?t=729">12:09</a></td>
+<td>12:09</td>
 <td>the error rate is at least the singleton rate, a floor (also 14:04)</td>
 <td>it is a bound with slack terms that holds with 99% probability for a calibrated model that answers everything; it is vacuous for small N and abstention escapes it</td>
 <td>Kalai et al.&nbsp;2025, Theorem 2</td>
 </tr>
 <tr class="odd">
-<td><a href="https://youtu.be/wqo2eO7Yx50?t=925">15:25</a></td>
+<td>15:25</td>
 <td>guessing wins by more the less the model knows</td>
 <td>answering beats abstaining by a margin of p, so the incentive to guess is smallest where the model knows least</td>
 <td>Kalai et al.&nbsp;2026</td>
 </tr>
 <tr class="even">
-<td><a href="https://youtu.be/wqo2eO7Yx50?t=1006">16:46</a></td>
+<td>16:46</td>
 <td>every one replaced a benchmark that had saturated</td>
 <td>unsourced; IFEval and SWE-bench had no saturated predecessor</td>
 <td>Kalai et al.&nbsp;2025, Table 2</td>
 </tr>
 </tbody>
 </table>
+</section>
 </section>
 <section id="session-14-ethics-bias-and-what-we-do-not-know-7.2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="session-14-ethics-bias-and-what-we-do-not-know-7.2">Session 14: Ethics, Bias, and What We Do Not Know (§7.2)</h2>
